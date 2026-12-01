@@ -100,7 +100,7 @@ jobs:
             echo "- \`$image\`: $(docker image inspect --format '{{.Size}}' "$image" | numfmt --to=si)B" >> "$GITHUB_STEP_SUMMARY"
           done
       - name: CycloneDX 1.6 SBOM of the standalone image
-        uses: anchore/sbom-action@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c # v0.24.3
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           image: danfoss-link-mqtt:tested
           format: cyclonedx-json@1.6
@@ -109,7 +109,7 @@ jobs:
           upload-artifact: false
           upload-release-assets: false
       - name: CycloneDX 1.6 SBOM of the add-on image
-        uses: anchore/sbom-action@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c # v0.24.3
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           image: danfoss-link-cc-mqtt:tested
           format: cyclonedx-json@1.6
